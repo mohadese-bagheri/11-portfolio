@@ -1,0 +1,265 @@
+
+@font-face{
+    font-family: vazirmatn;
+    src: url(../fonts/Vazir.woff);
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    font-family: vazirmatn;
+    box-sizing: border-box;
+    direction: ltr;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    scroll-behavior: smooth;
+}
+
+body{
+   color: black;
+}
+
+.site_header{
+    display: flex;
+    align-items: center;
+    padding: 0rem;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo{
+    width: 100px;
+    height: 100px;
+    border-right: 1px solid #ddd;
+    background: url(/assests/images/loggo.jpg);
+    background-size: cover;
+}
+
+.site_header_nav{
+    display: flex;
+    gap: 2rem;
+    flex-grow: 1;
+    margin-left: 3rem;
+}
+
+.site_header_nav a{
+    color: inherit;
+    font-size: 18px;
+}
+
+.site_header_nav a.active{
+    border-bottom: 1px solid black;
+}
+
+.site_action{
+    display: flex;
+}
+
+.site_action div{
+    width: 100px;
+    height: 100px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border-left: 1px solid #ddd;
+    font-size: 1.5rem;
+}
+
+.portfolio{
+    width: 1240px;
+    margin: 5rem auto;
+}
+
+.portfolio h1{
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.breadcrumb{
+    margin-bottom: 3rem;
+    color: rgb(114, 113, 113);
+}
+
+.tabs{
+    margin-top: 40px;
+}
+
+.tabs input[type='radio']{
+    display: none;
+}
+
+.filter{
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.filter label{
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 17px;
+    padding: 0.2rem 0;
+}
+
+.filter label.active{
+    border-bottom: 2px solid black;
+}
+
+.tab_content_wrapper{
+    position: relative;
+}
+
+.tab_content{
+    display: none;
+}
+
+#tab1:checked ~ .tab_content_wrapper #tab1_content,
+#tab2:checked ~ .tab_content_wrapper #tab2_content,
+#tab3:checked ~ .tab_content_wrapper #tab3_content,
+#tab4:checked ~ .tab_content_wrapper #tab4_content{
+    display: block;
+}
+
+.grid_containor{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 2rem;
+}
+
+@keyframes fadeup{
+    from{
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.item{
+    opacity: 0;
+    animation: fadeup  0.6s  ease-out forwards;
+}
+
+.item:nth-child(1){
+    animation-delay: 0.1s;
+}
+
+.item:nth-child(2){
+    animation-delay: 0.2;
+}
+
+.item:nth-child(3){
+    animation-delay: 0.3;
+}
+
+.item:nth-child(4){
+    animation-delay: 0.4;
+}
+
+.item:nth-child(5){
+    animation-delay: 0.5;
+}
+
+.item:nth-child(6){
+    animation-delay: 0.6s;
+}
+
+.item:nth-child(7){
+    animation-delay: 0.7s;
+}
+
+.item:nth-child(8){
+    animation-delay: 0.8s;
+}
+
+.item:nth-child(9){
+    animation-delay: 0.9;
+}
+
+.item img{
+    width: 100%;
+    display: block;
+}
+
+.item h3{
+    margin-top: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.item h4{
+    font-size: 1rem;
+    font-weight: lighter;
+}
+
+
+.footer{
+    background-color: black;
+    color: #ddd;
+    padding: 80px 20px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+
+
+h2{
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+h1{
+    font-size: 40px;
+    margin-bottom: 80px;
+    
+}
+
+.footer_columns{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 60px;
+    margin: 50px auto;
+}
+
+.columns{
+    text-align: center;
+    min-width: 180px;
+}
+
+.columns h3{
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.columns p, .columns a{
+    font-size: 18px;
+    display: block;
+    text-decoration: none;
+    color: #ddd;
+    margin: 6px 0;
+}
+
+.scroll_top{
+    background-color: white;
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 60px;
+    height: 60px;
+    border: 1px solid #ddd;
+    border-radius: 50%;
+    color: black;
+    font-size: 18px;
+    text-align: center;
+    line-height: 60px;
+    transition: all 0.4s ease;
+}
+
+.scroll_top:hover{
+    background-color: brown;
+}
